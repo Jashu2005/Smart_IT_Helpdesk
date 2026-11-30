@@ -20,6 +20,9 @@ The project simulates an internal helpdesk environment where employee tickets ar
 - Advanced reporting dashboard
 - LLM-powered helpdesk assistant
 
+## CI Workflow
+
+GitHub Actions workflow added for automated checks.
 ---
 
 ## Project Structure
