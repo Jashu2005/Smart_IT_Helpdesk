@@ -13,6 +13,13 @@ Smart IT Helpdesk is a capstone project demonstrating practical skills in:
 
 The project simulates an internal helpdesk environment where employee tickets are analysed across multiple technologies.
 
+## Future Improvements
+
+- Integration with ticketing systems
+- Automated email notifications
+- Advanced reporting dashboard
+- LLM-powered helpdesk assistant
+
 ---
 
 ## Project Structure
@@ -31,3 +38,4 @@ Smart-IT-Helpdesk/
 └── .github/
     └── workflows/
         └── python-ci.yml
+
