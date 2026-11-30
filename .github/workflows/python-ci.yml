@@ -1,0 +1,29 @@
+name* Python CI
+
+on:
+ *push:
+  pull_request:
+
+jobs:
+  bui*d*
+
+    runs-on: ubuntu*latest
+
+    steps:
+
+    - name* Checkout Repository
+      uses: a*tions/checkout@v4
+
+*   - name: Setup Python
+      uses**actions/setup-python@v5
+
+*     with:
+        python-version:*'3.*1'
+
+    - name: Verify*Python Files
+      run: |
+*       python -m py_compile help*esk_python.py
+        python -m py*compile*helpdesk_ai_assistant.py
+
+    - na*e: Success
+      run: echo*"Build Passed*
